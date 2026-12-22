@@ -1,0 +1,15 @@
+agent_name: Structure_rag_remem
+remem_revision: d87840be922c9815a3c97ec24d9c25e4af5c295a
+ordered_facts: true
+model: openai/gpt-4o-mini
+embedding_model: openai/text-embedding-3-small
+temperature: 0.7
+output_dir: ./outputs/gpt-4o-mini-remem-ordered
+chunk_size: 1024
+extract_method: episodic_gist
+retrieve_num: 10
+retrieval_top_k: 200
+linking_top_k: 5
+agent_max_steps: 5
+memory_llm_max_tokens: 16384
+reasoning_llm_max_tokens: 2048

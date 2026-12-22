@@ -1,0 +1,6 @@
+# Additional dependencies for online REMem inference.
+# Shared packages (including CPU PyTorch, OpenAI and the benchmark metrics)
+# come from the project's uv.lock, installed into an isolated environment.
+python_igraph==0.11.8
+bm25s==0.3.17
+PyStemmer==3.2.1

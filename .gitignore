@@ -1,0 +1,9 @@
+.benchmark/
+.cache/
+.env
+.venv/
+__pycache__/
+results/*
+!results/comparison.csv
+!results/experiments_results.zip
+**/.checkpoints/

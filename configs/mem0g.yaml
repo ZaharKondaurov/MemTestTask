@@ -1,0 +1,10 @@
+agent_name: Structure_rag_mem0g
+model: gpt-4o-mini
+temperature: 0.7
+input_length_limit: 10000000
+buffer_length: 1000
+output_dir: ./outputs/gpt-4o-mini-mem0g-context-fixed
+agent_chunk_size: 1024
+retrieve_num: 100
+enable_graph: true
+memory_llm_max_tokens: 16384
